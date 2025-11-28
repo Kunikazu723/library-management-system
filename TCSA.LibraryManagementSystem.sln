@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TCSA.LibraryManagementSystem", "TCSA.LibraryManagementSystem.csproj", "{9834F18F-AD69-AC0E-1702-DE0F5566D1B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9834F18F-AD69-AC0E-1702-DE0F5566D1B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9834F18F-AD69-AC0E-1702-DE0F5566D1B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9834F18F-AD69-AC0E-1702-DE0F5566D1B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9834F18F-AD69-AC0E-1702-DE0F5566D1B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {161C78FB-5926-4C18-90F1-DDD583F294D6}
+	EndGlobalSection
+EndGlobal

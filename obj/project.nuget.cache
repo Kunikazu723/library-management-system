@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "x1cc61l49Hg=",
+  "success": true,
+  "projectFilePath": "E:\\csharplearning\\CsharpAcademy\\TCSA.LibraryManagementSystem\\TCSA.LibraryManagementSystem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hyank\\.nuget\\packages\\spectre.console\\0.54.0\\spectre.console.0.54.0.nupkg.sha512"
+  ],
+  "logs": []
+}
