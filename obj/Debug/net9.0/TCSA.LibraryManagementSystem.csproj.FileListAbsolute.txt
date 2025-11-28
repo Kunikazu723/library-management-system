@@ -15,3 +15,4 @@ E:\csharplearning\CsharpAcademy\TCSA.LibraryManagementSystem\obj\Debug\net9.0\re
 E:\csharplearning\CsharpAcademy\TCSA.LibraryManagementSystem\obj\Debug\net9.0\TCSA.LibraryManagementSystem.pdb
 E:\csharplearning\CsharpAcademy\TCSA.LibraryManagementSystem\obj\Debug\net9.0\TCSA.LibraryManagementSystem.genruntimeconfig.cache
 E:\csharplearning\CsharpAcademy\TCSA.LibraryManagementSystem\obj\Debug\net9.0\ref\TCSA.LibraryManagementSystem.dll
+E:\csharplearning\CsharpAcademy\TCSA.LibraryManagementSystem\obj\Debug\net9.0\TCSA.LibraryManagementSystem.sourcelink.json

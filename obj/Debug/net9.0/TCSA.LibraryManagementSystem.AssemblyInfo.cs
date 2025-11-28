@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TCSA.LibraryManagementSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a5737756a18a969bc549b8065604e50b2b1b330d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f84f1055e3c6b6540f39f04d1550a8e3731c993c")]
 [assembly: System.Reflection.AssemblyProductAttribute("TCSA.LibraryManagementSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TCSA.LibraryManagementSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
