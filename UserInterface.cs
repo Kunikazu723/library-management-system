@@ -19,7 +19,10 @@ namespace TCSA.LibraryManagementSystem
                     .Title("What do you want to do next?")
                     .UseConverter(choice => Enums.MakePresentable(choice.ToString()))
                     .AddChoices(Enum.GetValues<MenuAction>()));
-
+                if (actionChoice == MenuAction.Exit)
+                {
+                    return;
+                }
                 var itemTypeChoice = AnsiConsole.Prompt(
                     new SelectionPrompt<ItemType>()
                     .Title("Select the type of item:")
@@ -40,8 +43,6 @@ namespace TCSA.LibraryManagementSystem
                     case MenuAction.DeleteItem:
                         DeleteItem(itemTypeChoice);
                         break;
-                    case MenuAction.Exit:
-                        return;
                 }
             }
         }
